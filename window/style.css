@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+  --bg: #0e1014;
+  --surface: #151820;
+  --surface-2: #1b1f29;
+  --border: #252a36;
+  --border-strong: #343b4b;
+  --text: #e4e7ee;
+  --muted: #8a92a3;
+  --faint: #5b6273;
+  --accent: #9ef01a;
+
+  --bug: #ff7a85;
+  --feature: #74b7ff;
+  --feedback: #f2c14e;
+  --idea: #7ee2a8;
+
+  --radius: 10px;
+  --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+  --mono: 'SF Mono', ui-monospace, Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+kbd {
+  font: 11px var(--mono);
+  color: var(--muted);
+  padding: 1px 5px;
+  border: 1px solid var(--border-strong);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+}
+
+[data-tag='bug'] {
+  --tag: var(--bug);
+}
+[data-tag='feature'] {
+  --tag: var(--feature);
+}
+[data-tag='feedback'] {
+  --tag: var(--feedback);
+}
+[data-tag='idea'] {
+  --tag: var(--idea);
+}

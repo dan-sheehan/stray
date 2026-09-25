@@ -1,0 +1,146 @@
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 14px 14px 10px;
+  gap: 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  -webkit-app-region: drag;
+}
+
+textarea,
+input,
+.tags {
+  -webkit-app-region: no-drag;
+}
+
+textarea {
+  flex: 1;
+  resize: none;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  font-size: 16px;
+  line-height: 1.45;
+  padding: 2px 2px;
+}
+
+textarea::placeholder,
+input::placeholder {
+  color: var(--faint);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.tags {
+  display: flex;
+  gap: 4px;
+}
+
+.tags button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px 5px 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.tags button kbd {
+  font-size: 10px;
+  padding: 0 4px;
+  border-bottom-width: 1px;
+  color: var(--faint);
+}
+
+.tags button:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.tags button[aria-checked='true'] {
+  color: var(--tag);
+  border-color: color-mix(in srgb, var(--tag) 60%, transparent);
+  background: color-mix(in srgb, var(--tag) 12%, var(--surface-2));
+}
+
+.tags button[aria-checked='true'] kbd {
+  color: var(--tag);
+  border-color: color-mix(in srgb, var(--tag) 45%, transparent);
+}
+
+.row input {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 5px 9px;
+  font-size: 12.5px;
+  outline: 0;
+}
+
+.row input:focus,
+.tags button:focus-visible {
+  border-color: var(--faint);
+  outline: 0;
+}
+
+#project {
+  flex: 1;
+  min-width: 0;
+}
+
+#date {
+  width: 58px;
+  font-family: var(--mono);
+  text-align: center;
+}
+
+.row input[aria-invalid='true'] {
+  border-color: var(--bug);
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 11.5px;
+  min-height: 18px;
+}
+
+#msg {
+  color: var(--bug);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hint {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: var(--faint);
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.hint kbd {
+  font-size: 10px;
+  padding: 0 4px;
+  border-bottom-width: 1px;
+  margin-left: 6px;
+}
